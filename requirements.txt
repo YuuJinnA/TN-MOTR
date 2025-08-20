@@ -1,0 +1,14 @@
+name: motrv2
+channels:
+  - defaults
+dependencies:
+  - python==3.9.20
+  - cudatoolkit=10.2
+  - pytorch-cuda=12.1
+  - torchaudio
+  - pytorch
+  - torchvision
+  - tqdm
+  - scipy
+  - pandas
+prefix: /home/kemove/anaconda3/envs/motrv2

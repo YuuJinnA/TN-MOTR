@@ -1,0 +1,4 @@
+# ninja log v6
+0	1774	1731314972247198831	/home/kemove/backup/motrv2/models/ops/build/temp.linux-x86_64-cpython-37/home/kemove/backup/motrv2/models/ops/src/cpu/ms_deform_attn_cpu.o	e06f1a8112b3a67c
+0	5974	1731314972247198831	/home/kemove/backup/motrv2/models/ops/build/temp.linux-x86_64-cpython-37/home/kemove/backup/motrv2/models/ops/src/cuda/ms_deform_attn_cuda.o	c8a6129ac9937f4d
+0	9668	1731314972247198831	/home/kemove/backup/motrv2/models/ops/build/temp.linux-x86_64-cpython-37/home/kemove/backup/motrv2/models/ops/src/vision.o	ca70111e65c7cbb1

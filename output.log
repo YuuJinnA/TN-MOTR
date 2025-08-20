@@ -1,0 +1,484 @@
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launch.py:208: FutureWarning: The module torch.distributed.launch is deprecated
+and will be removed in future. Use torchrun.
+Note that --use-env is set by default in torchrun.
+If your script expects `--local-rank` argument to be set, please
+change it to read from `os.environ['LOCAL_RANK']` instead. See 
+https://pytorch.org/docs/stable/distributed.html#launch-utility for 
+further instructions
+
+  main()
+W1213 10:14:40.299722 1297814 site-packages/torch/distributed/run.py:793] 
+W1213 10:14:40.299722 1297814 site-packages/torch/distributed/run.py:793] *****************************************
+W1213 10:14:40.299722 1297814 site-packages/torch/distributed/run.py:793] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1213 10:14:40.299722 1297814 site-packages/torch/distributed/run.py:793] *****************************************
+| distributed init (rank 0): env://
+[rank0]:[W1213 10:14:41.361362338 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 0]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+| distributed init (rank 1): env://
+[rank1]:[W1213 10:14:41.368359060 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 1]  using GPU 1 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+fatal: 不是 git 仓库（或者任何父目录）：.git
+git:
+  sha: N/A, status: clean, branch: N/A
+
+fatal: 不是 git 仓库（或者任何父目录）：.git
+Namespace(lr=0.0002, lr_backbone_names=['backbone.0'], lr_backbone=2e-05, lr_linear_proj_names=['reference_points', 'sampling_offsets'], lr_linear_proj_mult=0.1, batch_size=1, weight_decay=0.0001, epochs=5, lr_drop=4, save_period=50, lr_drop_epochs=None, clip_max_norm=0.1, meta_arch='motr', sgd=False, with_box_refine=True, two_stage=False, accurate_ratio=False, frozen_weights=None, num_anchors=1, backbone='resnet50', enable_fpn=False, dilation=False, position_embedding='sine', position_embedding_scale=6.283185307179586, num_feature_levels=4, enc_layers=6, dec_layers=6, dim_feedforward=1024, hidden_dim=256, dropout=0.0, nheads=8, num_queries=10, dec_n_points=4, enc_n_points=4, decoder_cross_self=False, sigmoid_attn=False, crop=False, cj=False, extra_track_attn=False, loss_normalizer=False, max_size=1333, val_width=800, filter_ignore=False, append_crowd=True, masks=False, aux_loss=True, mix_match=False, set_cost_class=2, set_cost_bbox=5, set_cost_giou=2, mask_loss_coef=1, dice_loss_coef=1, cls_loss_coef=2, bbox_loss_coef=5, giou_loss_coef=2, focal_alpha=0.25, dataset_file='e2e_dance', gt_file_train=None, gt_file_val=None, coco_path='/data/workspace/detectron2/datasets/coco/', coco_panoptic_path=None, remove_difficult=False, output_dir='.', device='cuda', seed=42, resume='', start_epoch=0, eval=False, vis=False, num_workers=2, pretrained='/home/kemove/backup/motrv2/configs/r50_deformable_detr_plus_iterative_bbox_refinement-checkpoint.pth', cache_mode=False, mot_path='datasets/MOT', det_db='det_db_motrv2.json', input_video='figs/demo.mp4', data_txt_path_train='./datasets/data_path/detmot17.train', data_txt_path_val='./datasets/data_path/detmot17.train', img_path='data/valid/JPEGImages/', query_interaction_layer='QIMv2', sample_mode='random_interval', sample_interval=10, random_drop=0.1, fp_ratio=0.3, merger_dropout=0.0, update_query_pos=False, sampler_steps=None, sampler_lengths=[5], exp_name='submit', memory_bank_score_thresh=0.0, memory_bank_len=4, memory_bank_type=None, memory_bank_with_self_attn=False, use_checkpoint=True, query_denoise=0.05, rank=0, world_size=2, gpu=0, dist_url='env://', distributed=True, dist_backend='nccl')
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet50_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet50_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+Training with Self-Cross Attention.
+number of params: 41653318
+Adding DanceTrack/train
+Found 40 videos, 41596 frames
+sampler_steps=None lenghts=[5]
+Found 19370 images
+/home/kemove/backup/motrv2/util/tool.py:19: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(model_path, map_location=lambda storage, loc: storage)
+/home/kemove/backup/motrv2/util/tool.py:19: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(model_path, map_location=lambda storage, loc: storage)
+loaded /home/kemove/backup/motrv2/configs/r50_deformable_detr_plus_iterative_bbox_refinement-checkpoint.pth
+Drop parameter transformer.reference_points.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+Drop parameter transformer.reference_points.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+Skip loading parameter class_embed.0.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.0.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.0.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.0.bias shape=torch.Size([91])
+Skip loading parameter class_embed.1.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.1.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.1.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.1.bias shape=torch.Size([91])
+Skip loading parameter class_embed.2.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.2.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.2.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.2.bias shape=torch.Size([91])
+Skip loading parameter class_embed.3.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.3.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.3.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.3.bias shape=torch.Size([91])
+Skip loading parameter class_embed.4.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.4.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.4.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.4.bias shape=torch.Size([91])
+Skip loading parameter class_embed.5.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.5.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.5.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.5.bias shape=torch.Size([91])
+Skip loading parameter query_embed.weight, required shapetorch.Size([10, 256]), loaded shapetorch.Size([300, 512]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.self_attn.in_proj_weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.self_attn.in_proj_bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.self_attn.out_proj.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.self_attn.out_proj.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear1.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear1.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear2.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear2.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear_feat1.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear_feat1.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear_feat2.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear_feat2.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm_feat.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm_feat.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm1.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm1.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm2.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm2.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param position.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param yolox_embed.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param refine_embed.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+Start training
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/functional.py:534: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /opt/conda/conda-bld/pytorch_1729647350383/work/aten/src/ATen/native/TensorShape.cpp:3595.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/functional.py:534: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /opt/conda/conda-bld/pytorch_1729647350383/work/aten/src/ATen/native/TensorShape.cpp:3595.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+
+        =================================
+        torch.Size([1, 16, 256]),torch.Size([1, 16, 256])
+        =================================
+        
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/kemove/backup/motrv2/main.py", line 335, in <module>
+[rank0]:     main(args)
+[rank0]:   File "/home/kemove/backup/motrv2/main.py", line 307, in main
+[rank0]:     train_stats = train_one_epoch_mot(
+[rank0]:   File "/home/kemove/backup/motrv2/engine.py", line 41, in train_one_epoch_mot
+[rank0]:     outputs = model(data_dict)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/parallel/distributed.py", line 1643, in forward
+[rank0]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/parallel/distributed.py", line 1459, in _run_ddp_forward
+[rank0]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/kemove/backup/motrv2/models/motr.py", line 714, in forward
+[rank0]:     tmp = checkpoint.CheckpointFunction.apply(fn, len(args), *args, *params)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/autograd/function.py", line 575, in apply
+[rank0]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank0]:   File "/home/kemove/backup/motrv2/util/checkpoint.py", line 21, in forward
+[rank0]:     output_tensors = ctx.run_function(*ctx.input_tensors)
+[rank0]:   File "/home/kemove/backup/motrv2/models/motr.py", line 703, in fn
+[rank0]:     frame_res = self._forward_single_image(frame, tmp, gtboxes)
+[rank0]:   File "/home/kemove/backup/motrv2/models/motr.py", line 551, in _forward_single_image
+[rank0]:     self.transformer(srcs, masks, pos, query_embed, ref_pts=ref_pts,
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 185, in forward
+[rank0]:     hs, inter_references = self.decoder(tgt, reference_points, memory,
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 459, in forward
+[rank0]:     output = layer(output, query_pos, reference_points_input, src, src_spatial_shapes,
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 419, in forward
+[rank0]:     return self._forward_self_cross(tgt, query_pos, reference_points, src, src_spatial_shapes,
+[rank0]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 386, in _forward_self_cross
+[rank0]:     tgt = self._for_forward_lightning_attn(tgt, query_pos, attn_mask)
+[rank0]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 353, in _for_forward_lightning_attn
+[rank0]:     assert 1 == 2
+[rank0]: AssertionError
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/kemove/backup/motrv2/main.py", line 335, in <module>
+[rank1]:     main(args)
+[rank1]:   File "/home/kemove/backup/motrv2/main.py", line 307, in main
+[rank1]:     train_stats = train_one_epoch_mot(
+[rank1]:   File "/home/kemove/backup/motrv2/engine.py", line 41, in train_one_epoch_mot
+[rank1]:     outputs = model(data_dict)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/parallel/distributed.py", line 1643, in forward
+[rank1]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/parallel/distributed.py", line 1459, in _run_ddp_forward
+[rank1]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/home/kemove/backup/motrv2/models/motr.py", line 714, in forward
+[rank1]:     tmp = checkpoint.CheckpointFunction.apply(fn, len(args), *args, *params)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/autograd/function.py", line 575, in apply
+[rank1]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank1]:   File "/home/kemove/backup/motrv2/util/checkpoint.py", line 21, in forward
+[rank1]:     output_tensors = ctx.run_function(*ctx.input_tensors)
+[rank1]:   File "/home/kemove/backup/motrv2/models/motr.py", line 703, in fn
+[rank1]:     frame_res = self._forward_single_image(frame, tmp, gtboxes)
+[rank1]:   File "/home/kemove/backup/motrv2/models/motr.py", line 551, in _forward_single_image
+[rank1]:     self.transformer(srcs, masks, pos, query_embed, ref_pts=ref_pts,
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 185, in forward
+[rank1]:     hs, inter_references = self.decoder(tgt, reference_points, memory,
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 459, in forward
+[rank1]:     output = layer(output, query_pos, reference_points_input, src, src_spatial_shapes,
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 419, in forward
+[rank1]:     return self._forward_self_cross(tgt, query_pos, reference_points, src, src_spatial_shapes,
+[rank1]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 386, in _forward_self_cross
+[rank1]:     tgt = self._for_forward_lightning_attn(tgt, query_pos, attn_mask)
+[rank1]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 353, in _for_forward_lightning_attn
+[rank1]:     assert 1 == 2
+[rank1]: AssertionError
+[rank0]:[W1213 10:14:46.816109305 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
+W1213 10:14:47.210762 1297814 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 1297818 closing signal SIGTERM
+E1213 10:14:47.242834 1297814 site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 0 (pid: 1297817) of binary: /home/kemove/anaconda3/envs/motrv2/bin/python
+Traceback (most recent call last):
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launch.py", line 208, in <module>
+    main()
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/typing_extensions.py", line 2636, in wrapper
+    return arg(*args, **kwargs)
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launch.py", line 204, in main
+    launch(args)
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launch.py", line 189, in launch
+    run(args)
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/run.py", line 910, in run
+    elastic_launch(
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+main.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2024-12-13_10:14:47
+  host      : b614
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1297817)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launch.py:208: FutureWarning: The module torch.distributed.launch is deprecated
+and will be removed in future. Use torchrun.
+Note that --use-env is set by default in torchrun.
+If your script expects `--local-rank` argument to be set, please
+change it to read from `os.environ['LOCAL_RANK']` instead. See 
+https://pytorch.org/docs/stable/distributed.html#launch-utility for 
+further instructions
+
+  main()
+W1213 10:15:01.220078 1298500 site-packages/torch/distributed/run.py:793] 
+W1213 10:15:01.220078 1298500 site-packages/torch/distributed/run.py:793] *****************************************
+W1213 10:15:01.220078 1298500 site-packages/torch/distributed/run.py:793] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1213 10:15:01.220078 1298500 site-packages/torch/distributed/run.py:793] *****************************************
+| distributed init (rank 0): env://
+| distributed init (rank 1): env://
+[rank1]:[W1213 10:15:02.265886354 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 1]  using GPU 1 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+[rank0]:[W1213 10:15:02.271833773 ProcessGroupNCCL.cpp:4115] [PG ID 0 PG GUID 0 Rank 0]  using GPU 0 to perform barrier as devices used by this process are currently unknown. This can potentially cause a hang if this rank to GPU mapping is incorrect.Specify device_ids in barrier() to force use of a particular device,or call init_process_group() with a device_id.
+fatal: 不是 git 仓库（或者任何父目录）：.git
+git:
+  sha: N/A, status: clean, branch: N/A
+
+fatal: 不是 git 仓库（或者任何父目录）：.git
+Namespace(lr=0.0002, lr_backbone_names=['backbone.0'], lr_backbone=2e-05, lr_linear_proj_names=['reference_points', 'sampling_offsets'], lr_linear_proj_mult=0.1, batch_size=1, weight_decay=0.0001, epochs=5, lr_drop=4, save_period=50, lr_drop_epochs=None, clip_max_norm=0.1, meta_arch='motr', sgd=False, with_box_refine=True, two_stage=False, accurate_ratio=False, frozen_weights=None, num_anchors=1, backbone='resnet50', enable_fpn=False, dilation=False, position_embedding='sine', position_embedding_scale=6.283185307179586, num_feature_levels=4, enc_layers=6, dec_layers=6, dim_feedforward=1024, hidden_dim=256, dropout=0.0, nheads=8, num_queries=10, dec_n_points=4, enc_n_points=4, decoder_cross_self=False, sigmoid_attn=False, crop=False, cj=False, extra_track_attn=False, loss_normalizer=False, max_size=1333, val_width=800, filter_ignore=False, append_crowd=True, masks=False, aux_loss=True, mix_match=False, set_cost_class=2, set_cost_bbox=5, set_cost_giou=2, mask_loss_coef=1, dice_loss_coef=1, cls_loss_coef=2, bbox_loss_coef=5, giou_loss_coef=2, focal_alpha=0.25, dataset_file='e2e_dance', gt_file_train=None, gt_file_val=None, coco_path='/data/workspace/detectron2/datasets/coco/', coco_panoptic_path=None, remove_difficult=False, output_dir='.', device='cuda', seed=42, resume='', start_epoch=0, eval=False, vis=False, num_workers=2, pretrained='/home/kemove/backup/motrv2/configs/r50_deformable_detr_plus_iterative_bbox_refinement-checkpoint.pth', cache_mode=False, mot_path='datasets/MOT', det_db='det_db_motrv2.json', input_video='figs/demo.mp4', data_txt_path_train='./datasets/data_path/detmot17.train', data_txt_path_val='./datasets/data_path/detmot17.train', img_path='data/valid/JPEGImages/', query_interaction_layer='QIMv2', sample_mode='random_interval', sample_interval=10, random_drop=0.1, fp_ratio=0.3, merger_dropout=0.0, update_query_pos=False, sampler_steps=None, sampler_lengths=[5], exp_name='submit', memory_bank_score_thresh=0.0, memory_bank_len=4, memory_bank_type=None, memory_bank_with_self_attn=False, use_checkpoint=True, query_denoise=0.05, rank=0, world_size=2, gpu=0, dist_url='env://', distributed=True, dist_backend='nccl')
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet50_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet50_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=None`.
+  warnings.warn(msg)
+Training with Self-Cross Attention.
+number of params: 41653318
+Adding DanceTrack/train
+Found 40 videos, 41596 frames
+sampler_steps=None lenghts=[5]
+Found 19370 images
+/home/kemove/backup/motrv2/util/tool.py:19: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(model_path, map_location=lambda storage, loc: storage)
+/home/kemove/backup/motrv2/util/tool.py:19: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  checkpoint = torch.load(model_path, map_location=lambda storage, loc: storage)
+loaded /home/kemove/backup/motrv2/configs/r50_deformable_detr_plus_iterative_bbox_refinement-checkpoint.pth
+Drop parameter transformer.reference_points.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+Drop parameter transformer.reference_points.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+Skip loading parameter class_embed.0.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.0.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.0.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.0.bias shape=torch.Size([91])
+Skip loading parameter class_embed.1.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.1.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.1.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.1.bias shape=torch.Size([91])
+Skip loading parameter class_embed.2.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.2.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.2.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.2.bias shape=torch.Size([91])
+Skip loading parameter class_embed.3.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.3.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.3.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.3.bias shape=torch.Size([91])
+Skip loading parameter class_embed.4.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.4.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.4.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.4.bias shape=torch.Size([91])
+Skip loading parameter class_embed.5.weight, required shapetorch.Size([1, 256]), loaded shapetorch.Size([91, 256]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.5.weight shape=torch.Size([91, 256])
+Skip loading parameter class_embed.5.bias, required shapetorch.Size([1]), loaded shapetorch.Size([91]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+load class_embed: class_embed.5.bias shape=torch.Size([91])
+Skip loading parameter query_embed.weight, required shapetorch.Size([10, 256]), loaded shapetorch.Size([300, 512]). If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.self_attn.in_proj_weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.self_attn.in_proj_bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.self_attn.out_proj.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.self_attn.out_proj.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear1.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear1.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear2.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear2.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear_feat1.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear_feat1.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear_feat2.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.linear_feat2.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm_feat.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm_feat.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm1.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm1.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm2.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param track_embed.norm2.bias.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param position.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param yolox_embed.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+No param refine_embed.weight.If you see this, your model does not fully load the pre-trained weight. Please make sure you set the correct --num_classes for your own dataset.
+Start training
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/functional.py:534: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /opt/conda/conda-bld/pytorch_1729647350383/work/aten/src/ATen/native/TensorShape.cpp:3595.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/functional.py:534: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /opt/conda/conda-bld/pytorch_1729647350383/work/aten/src/ATen/native/TensorShape.cpp:3595.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+
+        =================================
+        torch.Size([1, 16, 256]),torch.Size([1, 16, 256])
+        =================================
+        
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/kemove/backup/motrv2/main.py", line 335, in <module>
+[rank0]:     main(args)
+[rank0]:   File "/home/kemove/backup/motrv2/main.py", line 307, in main
+[rank0]:     train_stats = train_one_epoch_mot(
+[rank0]:   File "/home/kemove/backup/motrv2/engine.py", line 41, in train_one_epoch_mot
+[rank0]:     outputs = model(data_dict)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/parallel/distributed.py", line 1643, in forward
+[rank0]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/parallel/distributed.py", line 1459, in _run_ddp_forward
+[rank0]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/kemove/backup/motrv2/models/motr.py", line 714, in forward
+[rank0]:     tmp = checkpoint.CheckpointFunction.apply(fn, len(args), *args, *params)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/autograd/function.py", line 575, in apply
+[rank0]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank0]:   File "/home/kemove/backup/motrv2/util/checkpoint.py", line 21, in forward
+[rank0]:     output_tensors = ctx.run_function(*ctx.input_tensors)
+[rank0]:   File "/home/kemove/backup/motrv2/models/motr.py", line 703, in fn
+[rank0]:     frame_res = self._forward_single_image(frame, tmp, gtboxes)
+[rank0]:   File "/home/kemove/backup/motrv2/models/motr.py", line 551, in _forward_single_image
+[rank0]:     self.transformer(srcs, masks, pos, query_embed, ref_pts=ref_pts,
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 185, in forward
+[rank0]:     hs, inter_references = self.decoder(tgt, reference_points, memory,
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 459, in forward
+[rank0]:     output = layer(output, query_pos, reference_points_input, src, src_spatial_shapes,
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank0]:     return self._call_impl(*args, **kwargs)
+[rank0]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank0]:     return forward_call(*args, **kwargs)
+[rank0]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 419, in forward
+[rank0]:     return self._forward_self_cross(tgt, query_pos, reference_points, src, src_spatial_shapes,
+[rank0]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 386, in _forward_self_cross
+[rank0]:     tgt = self._for_forward_lightning_attn(tgt, query_pos, attn_mask)
+[rank0]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 353, in _for_forward_lightning_attn
+[rank0]:     assert 1 == 2
+[rank0]: AssertionError
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/kemove/backup/motrv2/main.py", line 335, in <module>
+[rank1]:     main(args)
+[rank1]:   File "/home/kemove/backup/motrv2/main.py", line 307, in main
+[rank1]:     train_stats = train_one_epoch_mot(
+[rank1]:   File "/home/kemove/backup/motrv2/engine.py", line 41, in train_one_epoch_mot
+[rank1]:     outputs = model(data_dict)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/parallel/distributed.py", line 1643, in forward
+[rank1]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/parallel/distributed.py", line 1459, in _run_ddp_forward
+[rank1]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/home/kemove/backup/motrv2/models/motr.py", line 714, in forward
+[rank1]:     tmp = checkpoint.CheckpointFunction.apply(fn, len(args), *args, *params)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/autograd/function.py", line 575, in apply
+[rank1]:     return super().apply(*args, **kwargs)  # type: ignore[misc]
+[rank1]:   File "/home/kemove/backup/motrv2/util/checkpoint.py", line 21, in forward
+[rank1]:     output_tensors = ctx.run_function(*ctx.input_tensors)
+[rank1]:   File "/home/kemove/backup/motrv2/models/motr.py", line 703, in fn
+[rank1]:     frame_res = self._forward_single_image(frame, tmp, gtboxes)
+[rank1]:   File "/home/kemove/backup/motrv2/models/motr.py", line 551, in _forward_single_image
+[rank1]:     self.transformer(srcs, masks, pos, query_embed, ref_pts=ref_pts,
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 185, in forward
+[rank1]:     hs, inter_references = self.decoder(tgt, reference_points, memory,
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 459, in forward
+[rank1]:     output = layer(output, query_pos, reference_points_input, src, src_spatial_shapes,
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+[rank1]:     return self._call_impl(*args, **kwargs)
+[rank1]:   File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+[rank1]:     return forward_call(*args, **kwargs)
+[rank1]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 419, in forward
+[rank1]:     return self._forward_self_cross(tgt, query_pos, reference_points, src, src_spatial_shapes,
+[rank1]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 386, in _forward_self_cross
+[rank1]:     tgt = self._for_forward_lightning_attn(tgt, query_pos, attn_mask)
+[rank1]:   File "/home/kemove/backup/motrv2/models/deformable_transformer_plus.py", line 353, in _for_forward_lightning_attn
+[rank1]:     assert 1 == 2
+[rank1]: AssertionError
+[rank0]:[W1213 10:15:07.708433045 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
+W1213 10:15:08.022483 1298500 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 1298504 closing signal SIGTERM
+E1213 10:15:08.137492 1298500 site-packages/torch/distributed/elastic/multiprocessing/api.py:869] failed (exitcode: 1) local_rank: 0 (pid: 1298503) of binary: /home/kemove/anaconda3/envs/motrv2/bin/python
+Traceback (most recent call last):
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launch.py", line 208, in <module>
+    main()
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/typing_extensions.py", line 2636, in wrapper
+    return arg(*args, **kwargs)
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launch.py", line 204, in main
+    launch(args)
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launch.py", line 189, in launch
+    run(args)
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/run.py", line 910, in run
+    elastic_launch(
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/kemove/anaconda3/envs/motrv2/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 269, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+main.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2024-12-13_10:15:08
+  host      : b614
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1298503)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
